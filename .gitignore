@@ -1,0 +1,28 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# Next.js / Vercel
+/.next/
+/out/
+/.vercel
+
+# Local analytics data & env
+/data/
+.env
+.env*.local
+
+# Large Linux ISO & disk images (host on GitHub Releases / Cloudflare R2 / SourceForge)
+*.iso
+*.img
+*.sha256
+*.sig
+*.torrent
+
+# Misc
+.DS_Store
+*.pem
+npm-debug.log*
+.tsbuildinfo
+next-env.d.ts
